@@ -10,6 +10,8 @@
 | [Lab4–5](labs/lab4-5/) | CUDA、共享内存、cuBLAS | [正式数据](labs/lab4-5/results/) · [Lab4 指导书](docs/实验4/) · [Lab5 指导书](docs/实验5/) |
 | [Lab6](labs/lab6/) | Llama AVX2 + OpenMP 推理 | [正式结果](labs/lab6/results/) · [指导书](docs/实验6/) |
 
+实验报告见 [reports/](reports/)。
+
 Lab1–3 需要 Linux x86-64、GCC/G++、CMake、AVX2/FMA 和 OpenMP。将下列 `lab3` 换成对应实验：
 
 ```bash
